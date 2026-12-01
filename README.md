@@ -1,4 +1,4 @@
-Hi, I'm Ahmed Tarek
+# Hi, I'm Ahmed Tarek 👋
 
 **Aspiring Data Engineer** | Computer Science & Information Technology student at Sinai University
 
@@ -6,10 +6,10 @@ I'm passionate about designing end-to-end data pipelines, building data warehous
 
 ## 🛠 Tech Stack
 
-**Databases & Warehousing:** SQL Server · T-SQL · Dimensional Modeling · Star & Snowflake Schema
-**ETL / ELT:** SSIS · CDC
-**Visualization:** Power BI
-**Currently learning:** Python for Data Engineering · Apache Airflow · dbt · Big Data · Cloud
+- **Databases & Warehousing:** SQL Server · T-SQL · Dimensional Modeling · Star & Snowflake Schema
+- **ETL / ELT:** SSIS · CDC
+- **Visualization:** Power BI
+- **Currently learning:** Python for Data Engineering · Apache Airflow · dbt · Big Data · Cloud
 
 ## 🎯 Goal
 
