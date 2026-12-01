@@ -1,4 +1,4 @@
-# Hi, I'm Ahmed Tarek 👋
+
 
 **Aspiring Data Engineer** | Computer Science & Information Technology student at Sinai University
 
