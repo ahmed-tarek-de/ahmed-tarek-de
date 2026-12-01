@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Ahmed Tarek 👋
 
-<!--
-**ahmed-tarek-de/ahmed-tarek-de** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring Data Engineer** | Computer Science & Information Technology student at Sinai University
 
-Here are some ideas to get you started:
+I'm passionate about designing end-to-end data pipelines, building data warehouses, and turning raw data into valuable insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+
+**Databases & Warehousing:** SQL Server · T-SQL · Dimensional Modeling · Star & Snowflake Schema
+**ETL / ELT:** SSIS · CDC
+**Visualization:** Power BI
+**Currently learning:** Python for Data Engineering · Apache Airflow · dbt · Big Data · Cloud
+
+## 🎯 Goal
+
+To grow into a professional Data Engineer by combining strong fundamentals, continuous learning, and real-world project experience.
+
+## 📫 Connect
+
+[LinkedIn](https://www.linkedin.com/in/ahmed-tarek-912209451/)
+
+*Always learning. Always building. Always improving.*
